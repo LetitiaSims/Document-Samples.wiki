@@ -15,4 +15,6 @@ Here is my text.
 
 ### Heading 3
 
-Welcome to the Document-Samples wiki!
+Welcome to the Document-Samples wiki! 
+
+[letitia.sims@gmail.com](mailto:letitia.sims@gmail.com)
